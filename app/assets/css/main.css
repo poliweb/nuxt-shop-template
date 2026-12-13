@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-court text-ink font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  /* Диагональный срез — мотив беговой дорожки, используется в hero и промо-блоках */
+  .diagonal {
+    clip-path: polygon(14% 0%, 100% 0%, 100% 100%, 0% 100%);
+  }
+
+  .diagonal-r {
+    clip-path: polygon(0% 0%, 100% 0%, 86% 100%, 0% 100%);
+  }
+
+  /* Пунктирная линия отрыва, как на биркe коробки из-под кроссовок */
+  .ticket-edge {
+    border-top: 1px dashed theme('colors.line');
+  }
+
+  /* Полосы дорожки — тонкая текстура без изображений */
+  .lane-stripes {
+    background-image: repeating-linear-gradient(
+      115deg,
+      rgb(255 255 255 / 0.06) 0px,
+      rgb(255 255 255 / 0.06) 2px,
+      transparent 2px,
+      transparent 14px
+    );
+  }
+
+  .underline-grow {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    background-size: 0% 1px;
+    transition: background-size 0.25s ease;
+  }
+
+  .underline-grow:hover {
+    background-size: 100% 1px;
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
