@@ -1,0 +1,2113 @@
+[
+  {
+    "id": 1,
+    "slug": "pulse-runner",
+    "name": "Pulse Runner",
+    "category": "run",
+    "price": 17990,
+    "tag": "Новинка",
+    "description": "Лёгкие беговые кроссовки с упругой пеной в средней части и дышащим сетчатым верхом.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": false
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 77,
+    "createdAt": "2026-01-18"
+  },
+  {
+    "id": 2,
+    "slug": "cinder-track",
+    "name": "Cinder Track",
+    "category": "run",
+    "price": 10990,
+    "description": "Лёгкие беговые кроссовки с упругой пеной в средней части и дышащим сетчатым верхом.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": false
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 97,
+    "createdAt": "2026-06-04"
+  },
+  {
+    "id": 3,
+    "slug": "tempo-glide",
+    "name": "Tempo Glide",
+    "category": "run",
+    "price": 8990,
+    "oldPrice": 12830,
+    "tag": "-30%",
+    "description": "Лёгкие беговые кроссовки с упругой пеной в средней части и дышащим сетчатым верхом.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 46,
+    "createdAt": "2026-10-07"
+  },
+  {
+    "id": 4,
+    "slug": "aero-stride",
+    "name": "Aero Stride",
+    "category": "run",
+    "price": 18990,
+    "description": "Лёгкие беговые кроссовки с упругой пеной в средней части и дышащим сетчатым верхом.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 85,
+    "createdAt": "2026-05-23"
+  },
+  {
+    "id": 5,
+    "slug": "pace-line",
+    "name": "Pace Line",
+    "category": "run",
+    "price": 18490,
+    "description": "Лёгкие беговые кроссовки с упругой пеной в средней части и дышащим сетчатым верхом.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": false
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 99,
+    "createdAt": "2026-01-08"
+  },
+  {
+    "id": 6,
+    "slug": "night-loop",
+    "name": "Night Loop",
+    "category": "run",
+    "price": 20990,
+    "description": "Лёгкие беговые кроссовки с упругой пеной в средней части и дышащим сетчатым верхом.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 33,
+    "createdAt": "2026-03-08"
+  },
+  {
+    "id": 7,
+    "slug": "ridge-trail",
+    "name": "Ridge Trail",
+    "category": "run",
+    "price": 19490,
+    "oldPrice": 25980,
+    "tag": "-25%",
+    "description": "Лёгкие беговые кроссовки с упругой пеной в средней части и дышащим сетчатым верхом.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": false
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": false
+      }
+    ],
+    "popularity": 87,
+    "createdAt": "2026-07-20"
+  },
+  {
+    "id": 8,
+    "slug": "split-second",
+    "name": "Split Second",
+    "category": "run",
+    "price": 8990,
+    "description": "Лёгкие беговые кроссовки с упругой пеной в средней части и дышащим сетчатым верхом.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": false
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 43,
+    "createdAt": "2026-02-10"
+  },
+  {
+    "id": 9,
+    "slug": "court-vector",
+    "name": "Court Vector",
+    "category": "basketball",
+    "price": 14490,
+    "description": "Баскетбольная модель с высокой посадкой, фиксацией голеностопа и цепкой подошвой для паркета.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": false
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": false
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 25,
+    "createdAt": "2026-03-12"
+  },
+  {
+    "id": 10,
+    "slug": "rim-rocket",
+    "name": "Rim Rocket",
+    "category": "basketball",
+    "price": 19990,
+    "tag": "Новинка",
+    "description": "Баскетбольная модель с высокой посадкой, фиксацией голеностопа и цепкой подошвой для паркета.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": false
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 30,
+    "createdAt": "2026-10-03"
+  },
+  {
+    "id": 11,
+    "slug": "high-post",
+    "name": "High Post",
+    "category": "basketball",
+    "price": 8990,
+    "oldPrice": 12830,
+    "tag": "-30%",
+    "description": "Баскетбольная модель с высокой посадкой, фиксацией голеностопа и цепкой подошвой для паркета.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": false
+      },
+      {
+        "size": "38",
+        "available": false
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": false
+      },
+      {
+        "size": "42",
+        "available": false
+      },
+      {
+        "size": "43",
+        "available": false
+      },
+      {
+        "size": "44",
+        "available": false
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": false
+      }
+    ],
+    "popularity": 8,
+    "createdAt": "2026-09-25"
+  },
+  {
+    "id": 12,
+    "slug": "fast-break",
+    "name": "Fast Break",
+    "category": "basketball",
+    "price": 9990,
+    "description": "Баскетбольная модель с высокой посадкой, фиксацией голеностопа и цепкой подошвой для паркета.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 85,
+    "createdAt": "2026-11-12"
+  },
+  {
+    "id": 13,
+    "slug": "paint-zone",
+    "name": "Paint Zone",
+    "category": "basketball",
+    "price": 14990,
+    "description": "Баскетбольная модель с высокой посадкой, фиксацией голеностопа и цепкой подошвой для паркета.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": false
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": false
+      }
+    ],
+    "popularity": 4,
+    "createdAt": "2026-06-03"
+  },
+  {
+    "id": 14,
+    "slug": "baseline-pro",
+    "name": "Baseline Pro",
+    "category": "basketball",
+    "price": 15990,
+    "tag": "Хит",
+    "description": "Баскетбольная модель с высокой посадкой, фиксацией голеностопа и цепкой подошвой для паркета.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": false
+      }
+    ],
+    "popularity": 55,
+    "createdAt": "2026-06-14"
+  },
+  {
+    "id": 15,
+    "slug": "crossover-mid",
+    "name": "Crossover Mid",
+    "category": "basketball",
+    "price": 14490,
+    "oldPrice": 20690,
+    "tag": "-30%",
+    "description": "Баскетбольная модель с высокой посадкой, фиксацией голеностопа и цепкой подошвой для паркета.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": false
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": false
+      },
+      {
+        "size": "44",
+        "available": false
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": false
+      }
+    ],
+    "popularity": 23,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": 16,
+    "slug": "street-lane",
+    "name": "Street Lane",
+    "category": "street",
+    "price": 11490,
+    "description": "Уличная пара на каждый день: мягкая стелька, плотная замша и подошва, которая не боится асфальта.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": false
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": false
+      },
+      {
+        "size": "44",
+        "available": false
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 52,
+    "createdAt": "2026-08-16"
+  },
+  {
+    "id": 17,
+    "slug": "block-party",
+    "name": "Block Party",
+    "category": "street",
+    "price": 10990,
+    "description": "Уличная пара на каждый день: мягкая стелька, плотная замша и подошва, которая не боится асфальта.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": false
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 84,
+    "createdAt": "2026-08-05"
+  },
+  {
+    "id": 18,
+    "slug": "metro-drift",
+    "name": "Metro Drift",
+    "category": "street",
+    "price": 10990,
+    "description": "Уличная пара на каждый день: мягкая стелька, плотная замша и подошва, которая не боится асфальта.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": false
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 10,
+    "createdAt": "2026-03-03"
+  },
+  {
+    "id": 19,
+    "slug": "asphalt-wave",
+    "name": "Asphalt Wave",
+    "category": "street",
+    "price": 17490,
+    "oldPrice": 20570,
+    "tag": "-15%",
+    "description": "Уличная пара на каждый день: мягкая стелька, плотная замша и подошва, которая не боится асфальта.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": false
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 26,
+    "createdAt": "2026-11-23"
+  },
+  {
+    "id": 20,
+    "slug": "corner-low",
+    "name": "Corner Low",
+    "category": "street",
+    "price": 12990,
+    "description": "Уличная пара на каждый день: мягкая стелька, плотная замша и подошва, которая не боится асфальта.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": false
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": false
+      }
+    ],
+    "popularity": 27,
+    "createdAt": "2026-09-09"
+  },
+  {
+    "id": 21,
+    "slug": "neon-avenue",
+    "name": "Neon Avenue",
+    "category": "street",
+    "price": 9990,
+    "tag": "Хит",
+    "description": "Уличная пара на каждый день: мягкая стелька, плотная замша и подошва, которая не боится асфальта.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": false
+      }
+    ],
+    "popularity": 70,
+    "createdAt": "2026-05-22"
+  },
+  {
+    "id": 22,
+    "slug": "urban-echo",
+    "name": "Urban Echo",
+    "category": "street",
+    "price": 9490,
+    "description": "Уличная пара на каждый день: мягкая стелька, плотная замша и подошва, которая не боится асфальта.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": false
+      },
+      {
+        "size": "38",
+        "available": false
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 62,
+    "createdAt": "2026-05-28"
+  },
+  {
+    "id": 23,
+    "slug": "daily-grid",
+    "name": "Daily Grid",
+    "category": "street",
+    "price": 8490,
+    "oldPrice": 9980,
+    "tag": "-15%",
+    "description": "Уличная пара на каждый день: мягкая стелька, плотная замша и подошва, которая не боится асфальта.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": false
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": false
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": false
+      }
+    ],
+    "popularity": 88,
+    "createdAt": "2026-03-18"
+  },
+  {
+    "id": 24,
+    "slug": "core-lift",
+    "name": "Core Lift",
+    "category": "training",
+    "price": 8490,
+    "description": "Тренировочные кроссовки с плоской устойчивой подошвой для зала, кроссфита и функциональных занятий.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": false
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 13,
+    "createdAt": "2026-06-25"
+  },
+  {
+    "id": 25,
+    "slug": "box-jump",
+    "name": "Box Jump",
+    "category": "training",
+    "price": 16490,
+    "description": "Тренировочные кроссовки с плоской устойчивой подошвой для зала, кроссфита и функциональных занятий.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 42,
+    "createdAt": "2026-07-26"
+  },
+  {
+    "id": 26,
+    "slug": "circuit-x",
+    "name": "Circuit X",
+    "category": "training",
+    "price": 18490,
+    "description": "Тренировочные кроссовки с плоской устойчивой подошвой для зала, кроссфита и функциональных занятий.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 29,
+    "createdAt": "2026-04-01"
+  },
+  {
+    "id": 27,
+    "slug": "grip-force",
+    "name": "Grip Force",
+    "category": "training",
+    "price": 18490,
+    "oldPrice": 23100,
+    "tag": "-20%",
+    "description": "Тренировочные кроссовки с плоской устойчивой подошвой для зала, кроссфита и функциональных занятий.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": false
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 33,
+    "createdAt": "2026-03-19"
+  },
+  {
+    "id": 28,
+    "slug": "studio-flex",
+    "name": "Studio Flex",
+    "category": "training",
+    "price": 11990,
+    "tag": "Хит",
+    "description": "Тренировочные кроссовки с плоской устойчивой подошвой для зала, кроссфита и функциональных занятий.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": false
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": false
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 66,
+    "createdAt": "2026-09-22"
+  },
+  {
+    "id": 29,
+    "slug": "power-base",
+    "name": "Power Base",
+    "category": "training",
+    "price": 19490,
+    "description": "Тренировочные кроссовки с плоской устойчивой подошвой для зала, кроссфита и функциональных занятий.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": false
+      },
+      {
+        "size": "38",
+        "available": false
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": false
+      },
+      {
+        "size": "42",
+        "available": false
+      },
+      {
+        "size": "43",
+        "available": false
+      },
+      {
+        "size": "44",
+        "available": false
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": false
+      }
+    ],
+    "popularity": 94,
+    "createdAt": "2026-11-07"
+  },
+  {
+    "id": 30,
+    "slug": "rep-counter",
+    "name": "Rep Counter",
+    "category": "training",
+    "price": 13490,
+    "description": "Тренировочные кроссовки с плоской устойчивой подошвой для зала, кроссфита и функциональных занятий.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": false
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 70,
+    "createdAt": "2026-03-07"
+  },
+  {
+    "id": 31,
+    "slug": "kickflip-low",
+    "name": "Kickflip Low",
+    "category": "skate",
+    "price": 14490,
+    "oldPrice": 20690,
+    "tag": "-30%",
+    "description": "Скейтовая модель с усиленным носком, вулканизированной подошвой и хорошим чувством доски.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": false
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 56,
+    "createdAt": "2026-11-07"
+  },
+  {
+    "id": 32,
+    "slug": "grind-rail",
+    "name": "Grind Rail",
+    "category": "skate",
+    "price": 15990,
+    "description": "Скейтовая модель с усиленным носком, вулканизированной подошвой и хорошим чувством доски.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": false
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 28,
+    "createdAt": "2026-04-05"
+  },
+  {
+    "id": 33,
+    "slug": "ollie-classic",
+    "name": "Ollie Classic",
+    "category": "skate",
+    "price": 7990,
+    "description": "Скейтовая модель с усиленным носком, вулканизированной подошвой и хорошим чувством доски.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": false
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": false
+      }
+    ],
+    "popularity": 88,
+    "createdAt": "2026-01-25"
+  },
+  {
+    "id": 34,
+    "slug": "deck-rider",
+    "name": "Deck Rider",
+    "category": "skate",
+    "price": 21490,
+    "description": "Скейтовая модель с усиленным носком, вулканизированной подошвой и хорошим чувством доски.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": false
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": false
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": false
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 85,
+    "createdAt": "2026-09-18"
+  },
+  {
+    "id": 35,
+    "slug": "bowl-session",
+    "name": "Bowl Session",
+    "category": "skate",
+    "price": 17490,
+    "oldPrice": 23310,
+    "tag": "-25%",
+    "description": "Скейтовая модель с усиленным носком, вулканизированной подошвой и хорошим чувством доски.",
+    "image": "/img/NikeShoes.png",
+    "tint": "deep",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": true
+      },
+      {
+        "size": "45",
+        "available": true
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 31,
+    "createdAt": "2026-11-09"
+  },
+  {
+    "id": 36,
+    "slug": "halfpipe-mid",
+    "name": "Halfpipe Mid",
+    "category": "skate",
+    "price": 19990,
+    "description": "Скейтовая модель с усиленным носком, вулканизированной подошвой и хорошим чувством доски.",
+    "image": "/img/NikeShoes.png",
+    "tint": "signal",
+    "sizes": [
+      {
+        "size": "36",
+        "available": true
+      },
+      {
+        "size": "37",
+        "available": true
+      },
+      {
+        "size": "38",
+        "available": true
+      },
+      {
+        "size": "39",
+        "available": true
+      },
+      {
+        "size": "40",
+        "available": true
+      },
+      {
+        "size": "41",
+        "available": true
+      },
+      {
+        "size": "42",
+        "available": true
+      },
+      {
+        "size": "43",
+        "available": true
+      },
+      {
+        "size": "44",
+        "available": false
+      },
+      {
+        "size": "45",
+        "available": false
+      },
+      {
+        "size": "46",
+        "available": true
+      }
+    ],
+    "popularity": 19,
+    "createdAt": "2026-04-03"
+  }
+]
